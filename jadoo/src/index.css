@@ -1,0 +1,11 @@
+@import "tailwindcss";
+::-webkit-scrollbar{
+    display: none;
+}
+.volkhov{
+    font-family: 'Volkhov';
+    font-weight: 500;
+}
+.gray{
+    color:#5E6282;
+}
